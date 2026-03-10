@@ -11,7 +11,7 @@ import uuid
 from datetime import datetime, timezone
 
 # Import route modules
-from routes import contact, analytics, content, auth
+from routes import contact, analytics, content, auth, twofa
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / '.env')
@@ -73,6 +73,7 @@ api_router.include_router(contact.router)
 api_router.include_router(analytics.router)
 api_router.include_router(content.router)
 api_router.include_router(auth.router)
+api_router.include_router(twofa.router)
 
 # Include the router in the main app
 app.include_router(api_router)
@@ -91,6 +92,16 @@ logging.basicConfig(
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
 )
 logger = logging.getLogger(__name__)
+
+@app.on_event("startup")
+async def startup_db_setup():
+    """Setup database indexes on startup"""
+    try:
+        # Create TTL index for OTP codes (auto-expire after expires_at)
+        await db.otp_codes.create_index("expires_at", expireAfterSeconds=0)
+        logger.info("Database indexes created successfully")
+    except Exception as e:
+        logger.warning(f"Index creation warning: {e}")
 
 @app.on_event("shutdown")
 async def shutdown_db_client():
