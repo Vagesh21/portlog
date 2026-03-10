@@ -17,110 +17,154 @@ db = client[os.environ.get('DB_NAME', 'portfolio_db')]
 # Default data to seed the database
 DEFAULT_PERSONAL_INFO = {
     "name": "Vagesh Anagani",
-    "title": "Cybersecurity Specialist",
-    "subtitle": "Master's Candidate in Business Information Systems (Cybersecurity)",
+    "title": "Cybersecurity & AI Systems Engineer",
+    "subtitle": "Master's Candidate in Cybersecurity at AIH Melbourne",
     "location": "Melbourne, Australia",
     "email": "vagesh.anagani@gmail.com",
-    "phone": "0412 037 261",
-    "bio": "Ambitious cybersecurity professional with expertise in penetration testing, network security, and secure application development. Passionate about protecting digital infrastructure and building resilient systems.",
-    "github": "https://github.com/vagesh",
-    "linkedin": "https://linkedin.com/in/vagesh-anagani"
+    "phone": "",
+    "bio": "Ambitious IT professional and Master's candidate in Cybersecurity at AIH Melbourne, with a B.Tech in Information Technology. Hands-on experience across cybersecurity, AI/ML, networking, and full-stack development. Passionate about building secure, intelligent systems — from CCTV AI monitoring platforms to blockchain security solutions. Strong track record across internships, academic projects, and self-driven builds spanning Python, React, Docker, Linux, and cloud infrastructure.",
+    "github": "https://github.com/Vagesh21",
+    "linkedin": "https://www.linkedin.com/in/vagesh-anagani-777952240/"
 }
 
 DEFAULT_SKILLS = [
-    {"category": "Penetration Testing", "level": 85},
-    {"category": "Network Security", "level": 90},
-    {"category": "Web Development", "level": 75},
-    {"category": "Cloud Security", "level": 70},
-    {"category": "Risk Assessment", "level": 80},
-    {"category": "DevOps & Containers", "level": 75}
+    {"category": "Cybersecurity (Penetration Testing, Threat Management)", "level": 90},
+    {"category": "Networking (TCP/IP, VLAN, Firewalls)", "level": 85},
+    {"category": "Python (FastAPI, AI/ML, Scripting)", "level": 88},
+    {"category": "React & TailwindCSS", "level": 80},
+    {"category": "MongoDB & SQL Databases", "level": 78},
+    {"category": "Docker, Linux & Server Management", "level": 85},
+    {"category": "AI/ML (OpenCV, Claude Vision, Classification)", "level": 82},
+    {"category": "Blockchain (Ethereum, Smart Contracts)", "level": 75}
 ]
 
 DEFAULT_PROJECTS = [
     {
         "id": 1,
-        "title": "Secure Blockchain Transactions",
-        "description": "Bachelor's capstone project implementing secure transaction protocols using blockchain technology",
-        "category": "Blockchain Security",
-        "duration": "Dec 2023 - May 2024",
-        "technologies": ["Blockchain", "Cryptography", "Smart Contracts", "Python"],
-        "status": "Completed",
-        "highlights": ["Implemented secure consensus mechanisms", "Performed security audits on smart contracts", "Reduced transaction vulnerabilities by 95%"],
-        "metrics": {"security_score": 95, "vulnerabilities_fixed": 12, "performance": 88}
+        "title": "SENTINEL — AI-Powered CCTV Monitoring",
+        "description": "Real-time AI-powered CCTV monitoring system with dual TP-Link Tapo cameras via RTSP, Python/OpenCV backend, Claude Vision for scene analysis, face detection, persistent person database, and WebSocket multi-tab dashboard.",
+        "category": "AI & Security",
+        "duration": "2024 - Present",
+        "technologies": ["Python", "OpenCV", "Claude Vision API", "WebSocket", "React", "MongoDB"],
+        "status": "Active",
+        "highlights": ["Dual camera RTSP streaming integration", "AI-powered scene analysis and threat detection", "Face recognition with persistent database", "Real-time multi-tab dashboard"],
+        "metrics": {"security_score": 95, "vulnerabilities_fixed": 8, "performance": 92}
     },
     {
         "id": 2,
-        "title": "Enterprise Cybersecurity Infrastructure",
-        "description": "Virtual internship project focusing on enterprise-level security implementations",
-        "category": "Network Security",
-        "duration": "May 2023 - July 2023",
-        "technologies": ["ISO 27001", "Metasploit", "Vulnerability Scanning", "Risk Assessment"],
-        "status": "Completed",
-        "highlights": ["Conducted comprehensive security audits", "Implemented ISO 27001 controls", "Reduced attack surface by 40%"],
-        "metrics": {"security_score": 92, "vulnerabilities_fixed": 28, "performance": 85}
+        "title": "portlog — Cybersecurity Portfolio",
+        "description": "This portfolio website featuring React frontend, FastAPI backend, MongoDB database, Docker containerization, admin CMS, visitor analytics, and JWT authentication.",
+        "category": "Full-Stack Development",
+        "duration": "2024 - Present",
+        "technologies": ["React", "FastAPI", "MongoDB", "Docker", "TailwindCSS", "JWT"],
+        "status": "Active",
+        "highlights": ["Complete admin CMS for content management", "Real-time visitor analytics dashboard", "Secure JWT-based authentication with 2FA", "Docker deployment ready"],
+        "metrics": {"security_score": 92, "vulnerabilities_fixed": 15, "performance": 90}
     },
     {
         "id": 3,
-        "title": "Self-Hosted Security Lab",
-        "description": "Raspberry Pi-based security testing environment with Docker containerization",
-        "category": "DevOps & Security",
-        "duration": "2023 - Present",
-        "technologies": ["Docker", "Nginx", "Raspberry Pi", "Linux", "SSL/TLS"],
-        "status": "Active",
-        "highlights": ["Configured secure reverse proxy with SSL/TLS", "Automated backup and monitoring systems", "Implemented secure authentication mechanisms"],
-        "metrics": {"security_score": 90, "vulnerabilities_fixed": 15, "performance": 92}
+        "title": "Blockchain Secure Transaction System",
+        "description": "Bachelor's capstone project implementing Ethereum-based secure transaction flow with smart contracts for tamper-proof financial operations.",
+        "category": "Blockchain Security",
+        "duration": "Dec 2023 - May 2024",
+        "technologies": ["Ethereum", "Geth", "Smart Contracts", "Solidity", "Python"],
+        "status": "Completed",
+        "highlights": ["Ethereum blockchain implementation", "Secure smart contract development", "Transaction verification system", "Security audit and testing"],
+        "metrics": {"security_score": 94, "vulnerabilities_fixed": 12, "performance": 88}
     },
     {
         "id": 4,
-        "title": "Secure PHP Authentication System",
-        "description": "Custom authentication system with 2FA, email verification, and session management",
-        "category": "Web Security",
+        "title": "Invoice Generator",
+        "description": "Web application generating DOCX/PDF invoices from templates for Krishna Sai Tours & Travels with automated calculations and professional formatting.",
+        "category": "Web Development",
         "duration": "2023",
-        "technologies": ["PHP", "MariaDB", "2FA", "PHPMailer", "Session Security"],
+        "technologies": ["Python", "Flask", "python-docx", "PDF Generation"],
         "status": "Completed",
-        "highlights": ["Implemented secure password hashing", "Built two-factor authentication system", "Prevented common web vulnerabilities (XSS, CSRF, SQL Injection)"],
-        "metrics": {"security_score": 88, "vulnerabilities_fixed": 10, "performance": 90}
+        "highlights": ["Template-based document generation", "Automated invoice calculations", "Multiple export formats (DOCX, PDF)"],
+        "metrics": {"security_score": 85, "vulnerabilities_fixed": 5, "performance": 95}
+    },
+    {
+        "id": 5,
+        "title": "Cybersecurity Lab Environment",
+        "description": "Comprehensive security testing environment with Kali Linux, Metasploit, vulnerability scanning tools, password list generation (cupp), and Windows Server 2022 Active Directory with roaming profiles and GPOs.",
+        "category": "Security Infrastructure",
+        "duration": "2023 - Present",
+        "technologies": ["Kali Linux", "Metasploit", "Windows Server 2022", "Active Directory", "GPO"],
+        "status": "Active",
+        "highlights": ["Penetration testing environment setup", "Active Directory domain configuration", "Group Policy management", "Vulnerability assessment tooling"],
+        "metrics": {"security_score": 96, "vulnerabilities_fixed": 30, "performance": 88}
+    },
+    {
+        "id": 6,
+        "title": "Network Monitor Dashboard",
+        "description": "Web dashboard showing live device availability (green/red status) with timestamps, historical graphs, and alerting for network monitoring.",
+        "category": "Network Security",
+        "duration": "2023",
+        "technologies": ["Python", "React", "ICMP", "SQLite", "Recharts"],
+        "status": "Completed",
+        "highlights": ["Real-time device status monitoring", "Historical availability tracking", "Visual status indicators", "Alert notifications"],
+        "metrics": {"security_score": 88, "vulnerabilities_fixed": 8, "performance": 94}
     }
 ]
 
 DEFAULT_CERTIFICATIONS = [
-    {"name": "CyberOps Associate", "issuer": "Cisco", "year": 2024, "verified": True, "color": "#00d4ff"},
+    {"name": "Introduction to Cybersecurity", "issuer": "Cisco", "year": 2024, "verified": True, "color": "#00d4ff"},
     {"name": "Cybersecurity Essentials", "issuer": "Cisco", "year": 2024, "verified": True, "color": "#10b981"},
-    {"name": "Cyber Threat Management", "issuer": "Cisco", "year": 2024, "verified": True, "color": "#06b6d4"},
-    {"name": "Introduction to Cybersecurity", "issuer": "Cisco", "year": 2024, "verified": True, "color": "#0ea5e9"},
-    {"name": "Ethical Hacking From Scratch", "issuer": "Udemy", "year": 2023, "verified": True, "color": "#f59e0b"},
+    {"name": "CyberOps Associate", "issuer": "Cisco", "year": 2024, "verified": True, "color": "#06b6d4"},
+    {"name": "Cyber Threat Management", "issuer": "Cisco", "year": 2024, "verified": True, "color": "#0ea5e9"},
     {"name": "Cloud Computing", "issuer": "NPTEL", "year": 2023, "verified": True, "color": "#8b5cf6"},
-    {"name": "PMP Certification", "issuer": "Udemy", "year": 2023, "verified": True, "color": "#ec4899"},
-    {"name": "Android App Development", "issuer": "A.P.S.S.D.C", "year": 2023, "verified": True, "color": "#14b8a6"}
+    {"name": "Android Application Development", "issuer": "A.P.S.S.D.C", "year": 2023, "verified": True, "color": "#14b8a6"},
+    {"name": "Learn Ethical Hacking From Scratch", "issuer": "Udemy", "year": 2023, "verified": True, "color": "#f59e0b"},
+    {"name": "Project Management Professional (PMP)", "issuer": "Udemy", "year": 2023, "verified": True, "color": "#ec4899"},
+    {"name": "Python Programming", "issuer": "A.P.S.S.D.C", "year": 2022, "verified": True, "color": "#3b82f6"},
+    {"name": "AI For Everyone", "issuer": "Coursera", "year": 2021, "verified": True, "color": "#ef4444"}
 ]
 
 DEFAULT_EXPERIENCE = [
     {
         "id": 1,
-        "title": "Cybersecurity Intern",
-        "company": "EduSkills",
-        "duration": "May 2023 - July 2023",
-        "location": "",
-        "description": "Virtual internship focusing on enterprise security implementations and risk assessment",
-        "achievements": ["Conducted security audits for enterprise systems", "Implemented ISO 27001 security controls", "Performed vulnerability assessments and penetration testing"]
+        "title": "AI CCTV System Developer",
+        "company": "SENTINEL Project",
+        "duration": "2024 - Present",
+        "location": "Melbourne, Australia",
+        "description": "Designing and building a dual-camera AI surveillance system with real-time scene analysis, face detection, and live dashboard.",
+        "achievements": ["Integrated dual TP-Link Tapo cameras via RTSP", "Implemented Claude Vision API for intelligent scene analysis", "Built face detection with persistent person database", "Created WebSocket-based real-time multi-tab dashboard"]
     },
     {
         "id": 2,
+        "title": "Blockchain Developer",
+        "company": "Bachelor's Capstone Project",
+        "duration": "Dec 2023 - May 2024",
+        "location": "",
+        "description": "Implemented Ethereum-based secure transaction flow as final year project.",
+        "achievements": ["Developed smart contracts for secure transactions", "Configured Geth Ethereum node", "Implemented transaction verification and auditing", "Documented security best practices"]
+    },
+    {
+        "id": 3,
+        "title": "Cybersecurity Virtual Intern",
+        "company": "EduSkills",
+        "duration": "May 2023 - July 2023",
+        "location": "",
+        "description": "Completed security assessments and threat analysis tasks in a virtual internship program.",
+        "achievements": ["Conducted comprehensive security assessments", "Performed threat analysis and reporting", "Implemented security controls based on ISO 27001", "Documented vulnerability findings and remediations"]
+    },
+    {
+        "id": 4,
         "title": "AI & ML Intern",
         "company": "TeamYuva Techno Solutions",
         "duration": "Aug 2022 - Sep 2022",
-        "location": "Hyderabad",
-        "description": "Worked on AI and machine learning projects using Python",
-        "achievements": ["Developed machine learning models for data analysis", "Implemented AI algorithms for pattern recognition", "Collaborated on cross-functional tech projects"]
+        "location": "Hyderabad, India",
+        "description": "Built classification models and ML pipelines using Python in an internship focused on AI/ML applications.",
+        "achievements": ["Developed machine learning classification models", "Built data preprocessing and ML pipelines", "Implemented pattern recognition algorithms", "Collaborated on cross-functional AI projects"]
     }
 ]
 
 DEFAULT_EDUCATION = [
     {
         "id": 1,
-        "degree": "Master of Business Information Systems in Cybersecurity",
+        "degree": "Master of Business Information Systems (Cybersecurity)",
         "institution": "Australian Institute of Higher Education (AIH)",
-        "location": "Melbourne, VIC",
+        "location": "Melbourne, Australia",
         "expected": "July 2026",
         "completed": "",
         "current": True
@@ -128,8 +172,8 @@ DEFAULT_EDUCATION = [
     {
         "id": 2,
         "degree": "B.Tech in Information Technology",
-        "institution": "SRK Institute of Technology",
-        "location": "",
+        "institution": "SRK Institute Of Technology",
+        "location": "India",
         "expected": "",
         "completed": "May 2024",
         "current": False
